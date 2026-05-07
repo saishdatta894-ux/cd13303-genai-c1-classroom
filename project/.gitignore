@@ -1,0 +1,10 @@
+*.zip
+project/starter/outputs/
+.git/objects/
+checkpoints/
+.cache/
+*.pt
+*.bin
+*.safetensors
+__pycache__/
+.ipynb_checkpoints/
